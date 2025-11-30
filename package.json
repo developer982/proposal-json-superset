@@ -1,7 +1,7 @@
 {
     "private": true,
     "devDependencies": {
-        "ecmarkup": "^3.0.0",
+        "ecmarkup": "^21.4.0",
         "@alrra/travis-scripts": "^3.0.1"
     },
     "scripts": {
